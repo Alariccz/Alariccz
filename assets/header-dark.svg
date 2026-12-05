@@ -1,0 +1,109 @@
+<svg width="880" height="210" viewBox="0 0 880 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg-dark" x1="0" y1="0" x2="880" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="50%" stop-color="#11161E" />
+      <stop offset="100%" stop-color="#0D1117" />
+    </linearGradient>
+    <linearGradient id="line-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E6EDF3" stop-opacity="0" />
+      <stop offset="50%" stop-color="#E6EDF3" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#E6EDF3" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="ambient-glow" cx="50%" cy="0%" r="70%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </radialGradient>
+    <style>
+      .title {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        font-size: 42px;
+        font-weight: 600;
+        letter-spacing: -0.03em;
+        fill: #F0F6FC;
+        opacity: 0;
+        animation: fadeUp 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.1s forwards;
+      }
+      .subtitle {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        font-size: 14.5px;
+        font-weight: 400;
+        letter-spacing: 0.04em;
+        fill: #8B949E;
+        opacity: 0;
+        animation: fadeUp 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.35s forwards;
+      }
+      .meta {
+        font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+        font-size: 11px;
+        letter-spacing: 0.14em;
+        fill: #6E7681;
+        opacity: 0;
+        animation: fadeIn 1s ease 0.55s forwards;
+      }
+      .pulse-ring {
+        transform-origin: 313px 168px;
+        animation: pulseRing 2.6s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+      }
+      .pulse-dot {
+        animation: breathe 2.6s ease-in-out infinite;
+      }
+      .sweep {
+        animation: sweepLine 4.5s ease-in-out infinite;
+      }
+      @keyframes fadeUp {
+        0% { opacity: 0; transform: translateY(8px); }
+        100% { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes fadeIn {
+        0% { opacity: 0; }
+        100% { opacity: 1; }
+      }
+      @keyframes pulseRing {
+        0% { transform: scale(0.8); opacity: 0.65; }
+        70% { transform: scale(2.4); opacity: 0; }
+        100% { transform: scale(2.4); opacity: 0; }
+      }
+      @keyframes breathe {
+        0%, 100% { opacity: 0.75; }
+        50% { opacity: 1; }
+      }
+      @keyframes sweepLine {
+        0% { transform: translateX(-220px); opacity: 0; }
+        30% { opacity: 1; }
+        70% { opacity: 1; }
+        100% { transform: translateX(220px); opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <!-- Card Surface -->
+  <rect x="0.5" y="0.5" width="879" height="209" rx="14" fill="url(#bg-dark)" stroke="#21262D" />
+  <rect x="0.5" y="0.5" width="879" height="209" rx="14" fill="url(#ambient-glow)" />
+
+  <!-- Subtle Corner Ticks -->
+  <path d="M24 32V24H32" stroke="#30363D" stroke-width="1.2" stroke-linecap="round" />
+  <path d="M856 32V24H848" stroke="#30363D" stroke-width="1.2" stroke-linecap="round" />
+  <path d="M24 178V186H32" stroke="#30363D" stroke-width="1.2" stroke-linecap="round" />
+  <path d="M856 178V186H848" stroke="#30363D" stroke-width="1.2" stroke-linecap="round" />
+
+  <!-- Top Micro Label -->
+  <text x="440" y="46" text-anchor="middle" class="meta">PORTFOLIO  /  GITHUB</text>
+
+  <!-- Main Name -->
+  <text x="440" y="98" text-anchor="middle" class="title">Alariccz</text>
+
+  <!-- Subtitle -->
+  <text x="440" y="128" text-anchor="middle" class="subtitle">Full-Stack Developer  ·  Web &amp; Interactive Experiences</text>
+
+  <!-- Subtle Animated Divider -->
+  <line x1="290" y1="144" x2="590" y2="144" stroke="#21262D" stroke-width="1" />
+  <g class="sweep">
+    <rect x="380" y="143.25" width="120" height="1.5" rx="0.75" fill="url(#line-grad)" />
+  </g>
+
+  <!-- Status Indicator -->
+  <circle cx="313" cy="168" r="3.5" fill="#3FB950" fill-opacity="0.35" class="pulse-ring" />
+  <circle cx="313" cy="168" r="3" fill="#3FB950" class="pulse-dot" />
+  <text x="325" y="172" class="meta" fill="#8B949E">BUILDING &amp; OPEN TO COLLABORATE</text>
+</svg>
